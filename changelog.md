@@ -9,6 +9,36 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 Entries are drafted with LLM assistance via [Chagent](https://github.com/kitschpatrol/chagent).
 
+## [3.8.0] - 2026-12-02
+
+### Added
+
+- Credit brewpub for publishing the Homebrew formula in generated `contributing` sections when the package declares it as a regular or development dependency or a package script runs `brewpub --tap <owner>/<tap>`.
+- Load ambient `.remarkrc.ts` files and apply their settings when rendering Markdown.
+
+### Changed
+
+- **Breaking:** Return a `usesBrewpub` boolean from `getReadmeMetadata()`. TypeScript callers that construct or mock `ReadmeMetadata` must supply the new field.
+
+### Security
+
+- Upgrade `unified-engine` to v12 to address four advisories affecting `cross-spawn`, `glob`, and `minimatch` in the runtime dependency tree.
+
+### Documentation
+
+- Update the `contributing` rule reference to explain how it detects brewpub.
+- Document the supported JSON, YAML, JavaScript, and TypeScript Remark configuration files and the `remarkConfig` field in `package.json`.
+- Refresh the project readme’s contributing section with current pull request guidance and links to Chagent and the changelog.
+
+### Maintenance
+
+- Upgrade `plur` to v7 and refresh the declared ranges for `lognow`, `remark-mdat`, and `type-fest`.
+- Refresh shared configuration, Chagent, brewpub, Vitest and its coverage tooling, and the readme plugins. Adopt shared lint defaults and adapt the JSON loader to the new lint rule for function parameters.
+- Update pnpm to 12.25.1, refresh minimum-release-age exemptions, and remove the `normalize-package-data` workspace override so local installs use the ranges declared by their dependencies.
+- Update the GitHub Actions that publish GitHub releases and open automated dependency update pull requests.
+- Link pnpm-managed skills under `.claude/skills` alongside `.agents/skills`.
+- Add tests for the `contributing` rule’s detection of brewpub dependencies and package scripts.
+
 ## [3.7.0] - 2026-11-19
 
 ### Added
@@ -1109,3 +1139,4 @@ Entries are drafted with LLM assistance via [Chagent](https://github.com/kitschp
 [3.6.6]: https://github.com/kitschpatrol/mdat/compare/v3.6.5...v3.6.6
 [3.6.7]: https://github.com/kitschpatrol/mdat/compare/v3.6.6...v3.6.7
 [3.7.0]: https://github.com/kitschpatrol/mdat/compare/v3.6.7...v3.7.0
+[3.8.0]: https://github.com/kitschpatrol/mdat/compare/v3.7.0...v3.8.0
