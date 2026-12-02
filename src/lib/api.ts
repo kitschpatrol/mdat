@@ -1,3 +1,4 @@
+/* eslint-disable unicorn/prefer-options-parameter -- Public API signatures; switching to an options object would break existing callers. */
 import type { VFile } from 'vfile'
 import { remark } from 'remark'
 import remarkGfm from 'remark-gfm'

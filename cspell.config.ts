@@ -1,7 +1,6 @@
 import { cspellConfig } from '@kitschpatrol/cspell-config'
 
 export default cspellConfig({
-	ignorePaths: ['./assets/*', '**/changelog.md'],
+	ignorePaths: ['./assets/*'],
 	ignoreWords: ['Abgrall', 'Anders', 'Bundlephobia', 'mdeval', 'Osame', 'tuplates'],
-	words: ['chagent'],
 })
