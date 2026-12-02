@@ -12,14 +12,14 @@ export function mdatJsonLoader(filePath: string, content: string): LoaderResult 
 	const defaultJsonLoader = defaultLoaders['.json']
 
 	const jsonObject = defaultJsonLoader(filePath, content) as JsonObject
-	return flattenJson(jsonObject)
+	return flattenJson(jsonObject, '', {})
 }
 
 // Turns a nested json object into a flat object with dot notation keys
 function flattenJson(
 	jsonObject: JsonObject,
-	parentKey: keyof JsonObject = '',
-	result: Record<string, string> = {},
+	parentKey: keyof JsonObject,
+	result: Record<string, string>,
 ): Record<string, string> {
 	for (const [key, value] of Object.entries(jsonObject)) {
 		const fullPath = parentKey === '' ? key : `${parentKey}.${key}`

@@ -1,10 +1,12 @@
 allowBuilds:
   puppeteer: true
 minimumReleaseAgeExclude:
-  - '@kitschpatrol/chagent@0.8.0'
-  - remark-mdat@3.1.4
-overrides:
-  normalize-package-data: ^9.0.0
+  - '@kitschpatrol/chagent@0.9.0'
+  - '@kitschpatrol/tldraw-cli@6.1.2'
+  - brewpub@0.5.2
+  - mdat-plugin-cli-help@3.4.3
+  - mdat-plugin-tldraw@3.0.3
+  - remark-mdat@3.1.5
 packages:
   - '.'
 peerDependencyRules:

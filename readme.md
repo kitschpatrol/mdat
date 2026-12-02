@@ -472,6 +472,8 @@ const [file] = await expand('readme.md')
 await write(file)
 ```
 
+<!-- eslint-disable unicorn/prefer-options-parameter -->
+
 ```ts
 function expandString(
   markdown: string,
@@ -479,6 +481,8 @@ function expandString(
   options?: { format?: boolean },
 ): Promise<VFile>
 ```
+
+<!-- eslint-enable unicorn/prefer-options-parameter -->
 
 #### `collapse` / `collapseString`
 
@@ -563,7 +567,7 @@ Rules can also be defined directly in `package.json`:
 
 > [!NOTE]
 >
-> `mdat` also searches for and merges any ambient Remark `.remarkrc` configuration files. This is unrelated to mdat rules, but it can affect how Markdown is rendered.
+> `mdat` also searches for and merges any ambient Remark configuration, from `.remarkrc` files (JSON, YAML, JavaScript, or TypeScript) or a `remarkConfig` field in `package.json`. This is unrelated to mdat rules, but it can affect how Markdown is rendered.
 
 #### Config format
 
@@ -970,9 +974,9 @@ Run `pnpm bench` to compare performance against `test/benchmarks/baseline.json`.
 
 [Issues](https://github.com/kitschpatrol/mdat/issues) are welcome and appreciated.
 
-Please open an issue to discuss changes before submitting a pull request. Unsolicited PRs (especially AI-generated ones) are unlikely to be merged.
+Please open an issue to discuss changes before submitting a pull request. Unsolicited PRs are unlikely to be merged.
 
-This repository uses [@kitschpatrol/shared-config](https://github.com/kitschpatrol/shared-config) (via its `ksc` CLI) for linting and formatting, plus [MDAT](https://github.com/kitschpatrol/mdat) for readme placeholder expansion.
+This repository uses [ksc](https://github.com/kitschpatrol/shared-config) to handle linting and formatting with the usual tools, plus [mdat](https://github.com/kitschpatrol/mdat) for readme placeholder expansion, and [chagent](https://github.com/kitschpatrol/chagent) to maintain the [changelog](changelog.md).
 
 ## License
 
