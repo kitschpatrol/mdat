@@ -107,6 +107,7 @@ export async function createReadmeInteractive(): Promise<string> {
  *
  * @returns Path to the created readme file.
  */
+// eslint-disable-next-line unicorn/prefer-default-parameters -- A default parameter would not replace null passed by JavaScript callers of this public API.
 export async function createReadme(options?: Partial<MdatReadmeCreateOptions>): Promise<string> {
 	const resolvedOptions = deepMergeDefined(
 		{

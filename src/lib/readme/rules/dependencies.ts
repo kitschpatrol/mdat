@@ -44,15 +44,19 @@ export default {
 				.optional()
 				.parse(options)
 
-			const { engines, operatingSystem, peerDependencies, runtimePlatform } =
-				await getReadmeMetadata()
+			const {
+				engines,
+				operatingSystem,
+				peerDependencies = [],
+				runtimePlatform = [],
+			} = await getReadmeMetadata()
 
 			const items: string[] = []
 			const engineEntries = Object.entries(engines ?? {})
-			const runtimePlatformEntries = runtimePlatform ?? []
+			const runtimePlatformEntries = runtimePlatform
 			// Optional peers are noise for most readers, they're documented where the
 			// feature that needs them is described
-			const peerDependencyEntries = (peerDependencies ?? []).filter(({ optional }) => !optional)
+			const peerDependencyEntries = peerDependencies.filter(({ optional }) => !optional)
 
 			// From engines (Node-specific, has separate name and version)
 			for (const [name, version] of engineEntries) {

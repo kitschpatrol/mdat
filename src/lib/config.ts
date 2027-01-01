@@ -53,6 +53,7 @@ export type ConfigToLoad = Array<Config | string> | Config | string
  * places. Merge precedence: Base Defaults < Defaults < Searched Config <
  * Additional Config
  */
+// eslint-disable-next-line unicorn/prefer-default-parameters -- A default parameter would not replace null passed by JavaScript callers of this public API.
 export async function loadConfig(options?: {
 	/**
 	 * Additional Config objects to merge.

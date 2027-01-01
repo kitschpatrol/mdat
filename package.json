@@ -56,13 +56,13 @@
 		"test": "vitest run"
 	},
 	"dependencies": {
-		"@clack/prompts": "^1.9.0",
+		"@clack/prompts": "^1.9.1",
 		"cosmiconfig": "^10.0.1",
 		"cosmiconfig-typescript-loader": "^6.3.0",
-		"deepmerge-ts": "^8.0.2",
-		"globby": "^16.2.4",
+		"deepmerge-ts": "^9.0.0",
+		"globby": "^17.0.0",
 		"gray-matter-es": "^0.2.1",
-		"lognow": "^0.8.9",
+		"lognow": "^0.9.1",
 		"mdast-util-toc": "^7.2.0",
 		"metascope": "^0.13.10",
 		"path-type": "^6.0.0",
@@ -77,14 +77,14 @@
 		"type-fest": "^6.0.3",
 		"unified-engine": "^12.0.1",
 		"untildify": "^6.0.0",
-		"vfile": "^6.0.3",
-		"yargs": "^18.2.0",
+		"vfile": "^6.0.4",
+		"yargs": "^18.2.1",
 		"zod": "^4.6.7"
 	},
 	"devDependencies": {
 		"@arethetypeswrong/core": "^0.18.5",
-		"@kitschpatrol/chagent": "^0.9.0",
-		"@kitschpatrol/shared-config": "^8.15.0",
+		"@kitschpatrol/chagent": "^0.11.0",
+		"@kitschpatrol/shared-config": "^8.16.0",
 		"@types/mdast": "^4.0.4",
 		"@types/node": "~24.13.6",
 		"@types/unist": "^3.0.3",
@@ -93,17 +93,17 @@
 		"brewpub": "^0.5.2",
 		"bumpp": "^12.3.0",
 		"execa": "^10.2.1",
-		"mdat-plugin-cli-help": "^3.4.3",
-		"mdat-plugin-example": "^3.0.2",
+		"mdat-plugin-cli-help": "^3.5.0",
+		"mdat-plugin-example": "^3.0.3",
 		"mdat-plugin-tldraw": "^3.0.3",
 		"nanoid": "^6.0.2",
-		"prettier": "^3.10.1",
+		"prettier": "^3.10.3",
 		"publint": "^0.3.25",
 		"shx": "^0.4.0",
-		"tsdown": "^0.23.7",
+		"tsdown": "^0.23.13",
 		"tslib": "^2.9.1",
 		"typescript": "~6.0.3",
-		"unplugin-raw": "^0.8.0",
+		"unplugin-raw": "^0.8.1",
 		"vitest": "^5.1.2"
 	},
 	"peerDependencies": {
@@ -114,7 +114,7 @@
 			"optional": true
 		}
 	},
-	"packageManager": "pnpm@12.25.1",
+	"packageManager": "pnpm@12.31.0",
 	"engines": {
 		"node": "^24.16.0 || >=26.3.0"
 	}

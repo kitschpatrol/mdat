@@ -29,10 +29,10 @@ export default {
 				return ''
 			}
 
-			const { packageManagers, runtimes } = developmentDependencies
+			const { packageManagers = [], runtimes = [] } = developmentDependencies
 			const items: string[] = []
 
-			for (const { name, version } of [...(runtimes ?? []), ...(packageManagers ?? [])]) {
+			for (const { name, version } of [...runtimes, ...packageManagers]) {
 				const info = TOOL_INFO[name.toLowerCase()]
 
 				const display = info ? `[${info.display}](${info.url})` : name
