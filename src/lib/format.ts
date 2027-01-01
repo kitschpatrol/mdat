@@ -1,10 +1,9 @@
-/* eslint-disable ts/no-restricted-types */
-
 import type Prettier from 'prettier'
 import path from 'node:path'
 import { log } from './log'
 
 let cachedPrettier: typeof Prettier | undefined
+// eslint-disable-next-line unicorn/no-null -- Null caches "no config found", distinct from an uncached undefined.
 const configCache = new Map<string, null | Prettier.Options>()
 
 /**

@@ -12,7 +12,7 @@ export type { ConfigResult as AmbientRemarkConfig } from 'unified-engine'
 
 function zeroPad(n: number, nMax: number): string {
 	const places = nMax === 0 ? 1 : Math.floor(Math.log10(Math.abs(nMax)) + 1)
-	return n.toString().padStart(places, '0')
+	return String(n).padStart(places, '0')
 }
 
 export async function getInputOutputPaths(

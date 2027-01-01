@@ -72,7 +72,7 @@ describe('deep merge of defined values only', () => {
 
 	it('should overwrite defined values with null', () => {
 		type Test = {
-			// eslint-disable-next-line ts/no-restricted-types
+			// eslint-disable-next-line unicorn/no-null -- The test covers null values.
 			baz: null | number
 			foo: string
 		}
